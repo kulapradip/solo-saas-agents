@@ -1,0 +1,128 @@
+# File: /solo-saas-agents/solo-saas-agents/examples/workflows/mvp-launch-workflow.md
+
+# MVP Launch Workflow
+
+## Overview
+This document outlines the workflow for launching a Minimum Viable Product (MVP). The goal is to validate the product idea with minimal resources and gather feedback for future iterations.
+
+## Steps
+
+1. **Define MVP Scope**
+   - Identify core features that solve the primary problem.
+   - Prioritize features based on user needs and business goals.
+
+2. **Market Research**
+   - Conduct surveys and interviews to understand target audience.
+   - Analyze competitors and market trends.
+
+3. **Design Prototyping**
+   - Create wireframes and mockups of the MVP.
+   - Use tools like Figma or Sketch for design.
+
+4. **Development**
+   - Set up the development environment.
+   - Implement core features using agile methodologies.
+   - Conduct regular code reviews and testing.
+
+5. **User Testing**
+   - Recruit early adopters for beta testing.
+   - Gather feedback on usability and functionality.
+
+6. **Launch**
+   - Prepare marketing materials and launch strategy.
+   - Release the MVP to the public.
+
+7. **Post-Launch Review**
+   - Collect user feedback and analytics.
+   - Identify areas for improvement and plan next steps.
+
+## Tools and Resources
+- Project Management: Trello, Asana
+- Design: Figma, Sketch
+- Development: GitHub, Docker
+- Feedback: Typeform, Google Forms
+
+---
+
+# File: /solo-saas-agents/solo-saas-agents/examples/workflows/content-marketing-workflow.md
+
+# Content Marketing Workflow
+
+## Overview
+This document outlines the workflow for implementing a content marketing strategy aimed at increasing brand awareness and driving traffic.
+
+## Steps
+
+1. **Define Goals**
+   - Set clear objectives for the content marketing campaign (e.g., increase website traffic, generate leads).
+
+2. **Audience Research**
+   - Identify target audience segments.
+   - Create buyer personas to tailor content.
+
+3. **Content Planning**
+   - Develop a content calendar outlining topics, formats, and publication dates.
+   - Brainstorm content ideas that align with audience interests.
+
+4. **Content Creation**
+   - Write, design, and produce content (blogs, videos, infographics).
+   - Ensure content is optimized for SEO.
+
+5. **Distribution**
+   - Share content across various channels (social media, email newsletters, partnerships).
+   - Utilize paid promotion if necessary.
+
+6. **Engagement**
+   - Monitor audience engagement and respond to comments and inquiries.
+   - Encourage sharing and interaction with the content.
+
+7. **Analysis and Optimization**
+   - Analyze performance metrics (traffic, engagement, conversions).
+   - Adjust strategy based on insights and feedback.
+
+## Tools and Resources
+- Content Management: WordPress, HubSpot
+- Analytics: Google Analytics, SEMrush
+- Social Media: Buffer, Hootsuite
+
+---
+
+# File: /solo-saas-agents/solo-saas-agents/examples/workflows/customer-feedback-workflow.md
+
+# Customer Feedback Workflow
+
+## Overview
+This document outlines the workflow for gathering and analyzing customer feedback to improve products and services.
+
+## Steps
+
+1. **Define Objectives**
+   - Determine what feedback is needed (product features, customer service).
+
+2. **Choose Feedback Channels**
+   - Select methods for collecting feedback (surveys, interviews, focus groups).
+
+3. **Design Feedback Tools**
+   - Create surveys using tools like SurveyMonkey or Google Forms.
+   - Prepare interview questions to guide discussions.
+
+4. **Collect Feedback**
+   - Distribute surveys and conduct interviews.
+   - Encourage participation through incentives if necessary.
+
+5. **Analyze Feedback**
+   - Compile and categorize feedback for analysis.
+   - Identify trends and common themes.
+
+6. **Implement Changes**
+   - Prioritize feedback for action based on impact and feasibility.
+   - Communicate changes to customers to show responsiveness.
+
+7. **Follow-Up**
+   - Reach out to customers who provided feedback to inform them of changes.
+   - Continue to gather feedback to ensure ongoing improvement.
+
+## Tools and Resources
+- Survey Tools: SurveyMonkey, Typeform
+- Data Analysis: Excel, Google Sheets
+- Communication: Email, CRM systems
